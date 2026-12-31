@@ -83,3 +83,13 @@ Vocal365 is a simulated AI voice bot service business. This project focuses on u
 ## Project Purpose
 
 This project demonstrates practical skills in data modeling, data transformation, DAX calculations, KPI development, dashboard design, and business-oriented data storytelling.
+## Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](executive-overview.png)
+
+### 2. Call Performance Analysis
+![Call Performance](call-performance.png)
+
+### 3. AI Bot & Service Performance
+![Bot Performance](bot-performance.png)
