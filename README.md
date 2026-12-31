@@ -93,3 +93,7 @@ This project demonstrates practical skills in data modeling, data transformation
 
 ### 3. AI Bot & Service Performance
 ![Bot Performance](bot-performance.png)
+
+## Power BI Dashboard File
+
+[Download Vocal365 Power BI Report (.pbix)](Vocal365_Report.pbix)
